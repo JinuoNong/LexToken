@@ -1,0 +1,13 @@
+PASS self-test pairs=20881 corrupt_errors=7223 bytes_unavailable=1
+trained 53279 51735, n=5000000 threads=16
+native OK
+resegmented OK
+native direct 0 0.000138 20.9024 20.9027
+native five 526614 6.74784 16.2682 22.7126
+native two 210028 5.68624 14.9765 23.2008
+native residual 4739872 382.008 17.0052 407.045
+resegmented direct 0 0.000118 173.708 173.708
+resegmented five 526614 8.90162 156.948 173.196
+resegmented two 210028 5.80548 165.945 171.751
+resegmented residual 4739872 378.372 119.772 511.269
+COMPLETED

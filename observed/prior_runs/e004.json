@@ -1,0 +1,189 @@
+{
+  "N": 5000000,
+  "shards": 5,
+  "duckdb_version": "1.5.6",
+  "pyarrow_version": "25.0.1",
+  "raw_arrow_mb": {
+    "URL": 453.7220754623413,
+    "Referer": 468.95161533355713,
+    "Title": 584.5808782577515
+  },
+  "queries": {
+    "LO_RANGE": "http://smeshariki.ru/",
+    "HI_RANGE": "http://stalker-",
+    "LO_PREF": "http://irr.ru/",
+    "HI_PREF": "http://irr.ru0"
+  },
+  "storage": {
+    "DuckDB_1.5.6_Uncompressed": {
+      "build_ms": 1510.7578737661242,
+      "file_mb": null,
+      "codecs": {
+        "URL": {
+          "Uncompressed": 1804
+        },
+        "Title": {
+          "Uncompressed": 2328
+        },
+        "Referer": {
+          "Uncompressed": 1863
+        }
+      },
+      "db_size_info": [
+        [
+          "1.4 GiB",
+          "37.2 GiB"
+        ]
+      ],
+      "blk_info": [
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    "DuckDB_1.5.6_FSST": {
+      "build_ms": 15176.267545670271,
+      "file_mb": 790.01171875,
+      "codecs": {
+        "Title": {
+          "Constant": 41,
+          "Uncompressed": 2,
+          "FSST": 1154
+        },
+        "Referer": {
+          "FSST": 1093,
+          "Constant": 41
+        },
+        "URL": {
+          "Constant": 41,
+          "FSST": 963
+        }
+      },
+      "db_size_info": [
+        [
+          "790.0 MiB",
+          "37.2 GiB"
+        ]
+      ],
+      "blk_info": [
+        [
+          "3160",
+          "3160",
+          "262144"
+        ]
+      ]
+    },
+    "LexToken_Tok65K": {
+      "total_mb": 442.04266452789307,
+      "raw_total_mb": 1507.25456905365,
+      "cols": {
+        "URL": {
+          "mb": 133.94775390625,
+          "train_ms": 1404.494156,
+          "renumber_subtree_ms": 16.865322,
+          "encode_16t_ms": 1006.174415
+        },
+        "Referer": {
+          "mb": 165.06915664672852,
+          "train_ms": 2360.647849,
+          "renumber_subtree_ms": 17.152572,
+          "encode_16t_ms": 1410.717608
+        },
+        "Title": {
+          "mb": 143.02575397491455,
+          "train_ms": 2862.771863,
+          "renumber_subtree_ms": 27.066623,
+          "encode_16t_ms": 2011.672125
+        }
+      }
+    }
+  },
+  "threads": {
+    "1t": {
+      "DuckDB_1.5.6_Uncompressed": {
+        "Q1_Range_Narrow_ms": 119.0141849219799,
+        "Q2_Prefix_ms": 140.37134777754545,
+        "Q3_MinMax_ms": 285.08778288960457,
+        "Q4_TopK100_URL_ms": 73.50290473550558,
+        "Q5_LateMat_TopK100_ms": 119.58661396056414,
+        "Q6a_FullSort_URL_ms": 4485.4630548506975,
+        "Q6b_FullSort_Title_ms": 3588.9012217521667,
+        "Q7_FullSort_2Col_ms": 5644.266088493168
+      },
+      "DuckDB_1.5.6_FSST": {
+        "Q1_Range_Narrow_ms": 868.0274579674006,
+        "Q2_Prefix_ms": 758.9414566755295,
+        "Q3_MinMax_ms": 917.2243745997548,
+        "Q4_TopK100_URL_ms": 579.778335057199,
+        "Q5_LateMat_TopK100_ms": 1326.3066206127405,
+        "Q6a_FullSort_URL_ms": 4883.208158425987,
+        "Q6b_FullSort_Title_ms": 4233.638862147927,
+        "Q7_FullSort_2Col_ms": 6923.284956254065
+      },
+      "PyArrow_25.0_Cpp": {
+        "Q1_Range_Narrow_ms": 95.92879470437765,
+        "Q2_Prefix_ms": 98.65524433553219,
+        "Q3_MinMax_ms": 215.37123899906874,
+        "Q4_TopK100_URL_ms": 165.33849481493235,
+        "Q5_LateMat_TopK100_ms": 155.49281239509583,
+        "Q6a_FullSort_URL_ms": 2491.9539093971252,
+        "Q6b_FullSort_Title_ms": 2377.1331133320928,
+        "Q7_FullSort_2Col_ms": 3106.186658143997
+      },
+      "LexToken_Tok65K": {
+        "Q1_Range_Narrow_ms": 23.622507,
+        "Q2_Prefix_ms": 21.871853,
+        "Q3_MinMax_ms": 66.891057,
+        "Q4_TopK100_URL_ms": 28.096027,
+        "Q5_LateMat_TopK100_ms": 38.916524,
+        "Q6a_FullSort_URL_ms": 1588.434822,
+        "Q6b_FullSort_Title_ms": 1325.625929,
+        "Q7_FullSort_2Col_ms": 2306.844882
+      }
+    },
+    "16t": {
+      "DuckDB_1.5.6_Uncompressed": {
+        "Q1_Range_Narrow_ms": 12.042737565934658,
+        "Q2_Prefix_ms": 11.722252704203129,
+        "Q3_MinMax_ms": 31.638100743293762,
+        "Q4_TopK100_URL_ms": 9.994843043386936,
+        "Q5_LateMat_TopK100_ms": 16.469852067530155,
+        "Q6a_FullSort_URL_ms": 412.59919572621584,
+        "Q6b_FullSort_Title_ms": 387.4797122552991,
+        "Q7_FullSort_2Col_ms": 582.5356030836701
+      },
+      "DuckDB_1.5.6_FSST": {
+        "Q1_Range_Narrow_ms": 71.02023903280497,
+        "Q2_Prefix_ms": 72.81389832496643,
+        "Q3_MinMax_ms": 87.10722159594297,
+        "Q4_TopK100_URL_ms": 61.27440929412842,
+        "Q5_LateMat_TopK100_ms": 127.03882530331612,
+        "Q6a_FullSort_URL_ms": 484.10569690167904,
+        "Q6b_FullSort_Title_ms": 463.284601457417,
+        "Q7_FullSort_2Col_ms": 694.4755343720317
+      },
+      "PyArrow_25.0_Cpp": {
+        "Q1_Range_Narrow_ms": 69.0752537921071,
+        "Q2_Prefix_ms": 71.40988111495972,
+        "Q3_MinMax_ms": 187.1859785169363,
+        "Q4_TopK100_URL_ms": 122.47675284743309,
+        "Q5_LateMat_TopK100_ms": 105.51766119897366,
+        "Q6a_FullSort_URL_ms": 2501.376261934638,
+        "Q6b_FullSort_Title_ms": 2386.743084527552,
+        "Q7_FullSort_2Col_ms": 3114.37317263335
+      },
+      "LexToken_Tok65K": {
+        "Q1_Range_Narrow_ms": 5.737576,
+        "Q2_Prefix_ms": 3.947546,
+        "Q3_MinMax_ms": 8.950103,
+        "Q4_TopK100_URL_ms": 9.639869,
+        "Q5_LateMat_TopK100_ms": 10.183361,
+        "Q6a_FullSort_URL_ms": 167.745667,
+        "Q6b_FullSort_Title_ms": 172.20676,
+        "Q7_FullSort_2Col_ms": 702.519952
+      }
+    }
+  }
+}

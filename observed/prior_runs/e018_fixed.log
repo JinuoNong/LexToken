@@ -1,0 +1,11 @@
+[e018] self_test OK, abi=20270018
+[e018] Running Unified D/N Sweep (N=1000000, threads=16)...
+  D/N=  0.1% (D=   1000, avg=118.0B): Raw=116.36MB | Dict=2.02MB (u32=3.93MB) | FC-BP=1.27MB (10b) | LexToken=13.86MB (V=41487)
+  D/N=  1.0% (D=  10000, avg=116.4B): Raw=114.87MB | Dict=3.05MB (u32=4.96MB) | FC-BP=2.38MB (14b) | LexToken=29.24MB (V=65535)
+  D/N=  5.0% (D=  50000, avg=116.7B): Raw=115.14MB | Dict=7.66MB (u32=9.57MB) | FC-BP=5.30MB (16b) | LexToken=31.06MB (V=65535)
+  D/N= 10.0% (D= 100000, avg=117.1B): Raw=115.47MB | Dict=15.36MB (u32=15.36MB) | FC-BP=8.68MB (17b) | LexToken=31.54MB (V=63004)
+  D/N= 25.0% (D= 250000, avg=117.1B): Raw=115.45MB | Dict=32.68MB (u32=32.68MB) | FC-BP=18.20MB (18b) | LexToken=31.80MB (V=59248)
+  D/N= 50.0% (D= 500000, avg=117.0B): Raw=115.38MB | Dict=61.52MB (u32=61.52MB) | FC-BP=33.38MB (19b) | LexToken=31.90MB (V=57898)
+  D/N=100.0% (D=1000000, avg=117.1B): Raw=115.46MB | Dict=119.28MB (u32=119.28MB) | FC-BP=62.67MB (20b) | LexToken=31.95MB (V=57903)
+[e018] Saved full/e018_fixed.json
+COMPLETED

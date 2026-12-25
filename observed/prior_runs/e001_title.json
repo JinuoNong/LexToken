@@ -1,0 +1,23 @@
+{
+  "dataset": "ClickBench_Title_1M",
+  "N": 1000000,
+  "raw_mb": 135.8128,
+  "german16_total_mb": 151.0715,
+  "tok65k_mb": 30.0263,
+  "tok65k_vocab": 50399,
+  "fsst256_mb": 68.5041,
+  "fsst256_syms": 255,
+  "encode_tok65k_ms": 2339.4144,
+  "encode_fsst256_ms": 5905.6444,
+  "decomp_tok65k_ms": 311.9962,
+  "decomp_fsst256_ms": 583.7765,
+  "workloads": {
+    "Range_Narrow": {"avg_matches": 5738.0000, "raw_ref_ms": 4.5448, "tok65k_decomp_eager_ms": 316.5410, "tok65k_decomp_lazy_ms": 8.0768, "tok65k_ours_ms": 4.5985, "fsst256_decomp_eager_ms": 588.3213, "fsst256_decomp_lazy_ms": 11.5925, "fsst256_ours_ms": 8.2713},
+    "Range_Med": {"avg_matches": 74995.7500, "raw_ref_ms": 4.8774, "tok65k_decomp_eager_ms": 316.8736, "tok65k_decomp_lazy_ms": 7.9267, "tok65k_ours_ms": 5.8942, "fsst256_decomp_eager_ms": 588.6540, "fsst256_decomp_lazy_ms": 11.3984, "fsst256_ours_ms": 9.1093},
+    "Prefix_Scan": {"avg_matches": 10159.6250, "raw_ref_ms": 2.3843, "tok65k_decomp_eager_ms": 314.3804, "tok65k_decomp_lazy_ms": 5.5607, "tok65k_ours_ms": 4.1612, "fsst256_decomp_eager_ms": 586.1608, "fsst256_decomp_lazy_ms": 8.7525, "fsst256_ours_ms": 7.2713},
+    "MinMax": {"raw_ref_ms": 3.5821, "tok65k_decomp_eager_ms": 315.5782, "tok65k_decomp_lazy_ms": 5.6595, "tok65k_ours_ms": 17.3438, "fsst256_decomp_eager_ms": 587.3586, "fsst256_decomp_lazy_ms": 9.0416, "fsst256_ours_ms": 19.7838},
+    "TopK_10_ASC": {"raw_ref_ms": 3.1262, "tok65k_decomp_eager_ms": 315.1224, "tok65k_decomp_lazy_ms": 3.0745, "tok65k_ours_ms": 5.5529, "fsst256_decomp_eager_ms": 586.9028, "fsst256_decomp_lazy_ms": 6.6765, "fsst256_ours_ms": 5.4122},
+    "TopK_100_DESC": {"raw_ref_ms": 2.7154, "tok65k_decomp_eager_ms": 314.7116, "tok65k_decomp_lazy_ms": 5.2847, "tok65k_ours_ms": 135.9802, "fsst256_decomp_eager_ms": 586.4920, "fsst256_decomp_lazy_ms": 9.4779, "fsst256_ours_ms": 139.3451},
+    "FullSort_1M": {"duckdb12b_raw_ms": 266.4288, "msd_radix_raw_ms": 3100.3736, "raw_ref_best_ms": 266.4288, "tok65k_decomp_eager_ms": 578.4249, "tok65k_ours_nolcp_ms": 149.0662, "tok65k_ours_ms": 144.1148, "fsst256_decomp_eager_ms": 850.2053, "fsst256_ours_nolcp_ms": 373.5866, "fsst256_ours_ms": 331.0868}
+  }
+}

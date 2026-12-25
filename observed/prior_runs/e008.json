@@ -1,0 +1,554 @@
+{
+  "duckdb_version": "1.5.6",
+  "multi_rg_5m": {
+    "col_URL": {
+      "mono_mb": 114.87426376342773,
+      "mono_build_16t_ms": 2739.367644302547,
+      "mrg20_mb": 123.43600368499756,
+      "mrg20_build_16t_ms": 2890.777684
+    },
+    "col_Referer": {
+      "mono_mb": 145.99566650390625,
+      "mono_build_16t_ms": 4244.708373211324,
+      "mrg20_mb": 159.60271167755127,
+      "mrg20_build_16t_ms": 3192.695465
+    },
+    "col_Title": {
+      "mono_mb": 123.95226383209229,
+      "mono_build_16t_ms": 4389.387667179108,
+      "mrg20_mb": 130.64703845977783,
+      "mrg20_build_16t_ms": 4197.947138
+    },
+    "total_3col": {
+      "mono_mb": 384.82219409942627,
+      "mono_build_16t_ms": 11373.463684692979,
+      "mrg20_mb": 413.68575382232666,
+      "mrg20_build_16t_ms": 10281.420287
+    },
+    "unclustered_1t": {
+      "range_ms": 9.594112,
+      "skipped_rgs_range": 0,
+      "prefix_ms": 9.021916,
+      "skipped_rgs_prefix": 0,
+      "topk100_ms": 671.09934,
+      "sort20_total_ms": 3532.049489,
+      "sort20_bridges_ms": 651.663235,
+      "sort20_local_sort_ms": 1246.584035,
+      "sort20_merge_ms": 1627.668676,
+      "mono_16t_range_ms": null,
+      "mono_16t_sort_ms": null
+    },
+    "unclustered_16t": {
+      "range_ms": 2.510717,
+      "skipped_rgs_range": 0,
+      "prefix_ms": 2.07861,
+      "skipped_rgs_prefix": 0,
+      "topk100_ms": 869.398142,
+      "sort20_total_ms": 648.104235,
+      "sort20_bridges_ms": 67.415043,
+      "sort20_local_sort_ms": 328.646014,
+      "sort20_merge_ms": 243.577214,
+      "mono_16t_range_ms": 2.441718,
+      "mono_16t_sort_ms": 184.57664
+    },
+    "clustered_16t": {
+      "mb": 117.90742206573486,
+      "build_ms": 3371.653245,
+      "range_no_zm_ms": 4.179456,
+      "range_with_zm_ms": 4.952091,
+      "range_skipped_rgs": 18,
+      "prefix_with_zm_ms": 7.782446,
+      "prefix_skipped_rgs": 17
+    }
+  },
+  "range_join_3m": {
+    "M_10000": {
+      "M": 10000,
+      "threads": {
+        "1t": {
+          "DuckDB_1.5.6_Uncompressed": 5123.992068693042,
+          "DuckDB_1.5.6_FSST": 5816.841064952314,
+          "LexToken_RuleIntervalDir": {
+            "total_ms": 119.87718,
+            "bridge_dir_ms": 18.485022,
+            "probe_ms": 101.493964,
+            "o1_accepts": 844892,
+            "o1_rejects": 1554000,
+            "straddles": 601108
+          }
+        },
+        "16t": {
+          "DuckDB_1.5.6_Uncompressed": 709.7080424427986,
+          "DuckDB_1.5.6_FSST": 767.3254087567329,
+          "LexToken_RuleIntervalDir": {
+            "total_ms": 51.403065,
+            "bridge_dir_ms": 25.94895,
+            "probe_ms": 25.213404,
+            "o1_accepts": 844892,
+            "o1_rejects": 1554000,
+            "straddles": 601108
+          }
+        }
+      },
+      "fact_mb": 67.05925846099854,
+      "rules_mb": 1.3107147216796875,
+      "expected_pairs": 1076277,
+      "expected_id_sum": 1595489926117
+    },
+    "M_50000": {
+      "M": 50000,
+      "threads": {
+        "1t": {
+          "DuckDB_1.5.6_Uncompressed": 5257.856233045459,
+          "DuckDB_1.5.6_FSST": 5895.56928165257,
+          "LexToken_RuleIntervalDir": {
+            "total_ms": 180.384568,
+            "bridge_dir_ms": 23.552606,
+            "probe_ms": 156.828044,
+            "o1_accepts": 661415,
+            "o1_rejects": 1616372,
+            "straddles": 722213
+          }
+        },
+        "16t": {
+          "DuckDB_1.5.6_Uncompressed": 762.6427887007594,
+          "DuckDB_1.5.6_FSST": 837.0742751285434,
+          "LexToken_RuleIntervalDir": {
+            "total_ms": 64.677116,
+            "bridge_dir_ms": 30.318342,
+            "probe_ms": 34.34919,
+            "o1_accepts": 661415,
+            "o1_rejects": 1616372,
+            "straddles": 722213
+          }
+        }
+      },
+      "fact_mb": 67.05925846099854,
+      "rules_mb": 4.9875946044921875,
+      "expected_pairs": 916163,
+      "expected_id_sum": 1430316098892
+    }
+  },
+  "hybrid_sql_5m": {
+    "1t": {
+      "DuckDB_1.5.6_Uncompressed": 143.13798397779465,
+      "DuckDB_1.5.6_FSST": 1365.7883005216718,
+      "LexToken_Hybrid_DuckDB": {
+        "total_ms": 147.7324878796935,
+        "filter_ms": 16.98015,
+        "mat_ms": 110.719151,
+        "arrow_handoff_ms": 2.5111669674515724,
+        "duckdb_agg_ms": 14.06080648303032,
+        "matched_rows": 246217
+      }
+    },
+    "16t": {
+      "DuckDB_1.5.6_Uncompressed": 18.118755891919136,
+      "DuckDB_1.5.6_FSST": 129.6760905534029,
+      "LexToken_Hybrid_DuckDB": {
+        "total_ms": 55.77099695801735,
+        "filter_ms": 7.15949,
+        "mat_ms": 24.030767,
+        "arrow_handoff_ms": 2.0557940006256104,
+        "duckdb_agg_ms": 22.410537116229534,
+        "matched_rows": 246217
+      }
+    }
+  },
+  "sensitivity": {
+    "vocab_sweep_url_1m": [
+      {
+        "V_cap": 255,
+        "V_actual": 255,
+        "active_mb": 172.73489665985107,
+        "comp_ratio": 0.5110385376800296,
+        "train_ms": 18.897525,
+        "renum_ms": 0.027002,
+        "enc16t_ms": 233.520228,
+        "range_16t_ms": 7.571696,
+        "sort_16t_ms": 59.139297
+      },
+      {
+        "V_cap": 1024,
+        "V_actual": 1024,
+        "active_mb": 93.52325630187988,
+        "comp_ratio": 0.9438742029086828,
+        "train_ms": 125.128173,
+        "renum_ms": 0.995991,
+        "enc16t_ms": 228.381119,
+        "range_16t_ms": 4.673674,
+        "sort_16t_ms": 51.382921
+      },
+      {
+        "V_cap": 4096,
+        "V_actual": 4096,
+        "active_mb": 88.91300392150879,
+        "comp_ratio": 0.9928152812527693,
+        "train_ms": 119.234362,
+        "renum_ms": 1.799809,
+        "enc16t_ms": 234.970763,
+        "range_16t_ms": 4.315725,
+        "sort_16t_ms": 52.570582
+      },
+      {
+        "V_cap": 16384,
+        "V_actual": 16384,
+        "active_mb": 30.901535034179688,
+        "comp_ratio": 2.8566279603172684,
+        "train_ms": 572.309795,
+        "renum_ms": 6.64642,
+        "enc16t_ms": 311.112702,
+        "range_16t_ms": 2.964208,
+        "sort_16t_ms": 44.760966
+      },
+      {
+        "V_cap": 32768,
+        "V_actual": 32768,
+        "active_mb": 22.241703987121582,
+        "comp_ratio": 3.9688590877063175,
+        "train_ms": 1150.520826,
+        "renum_ms": 13.937328,
+        "enc16t_ms": 339.551453,
+        "range_16t_ms": 2.263801,
+        "sort_16t_ms": 45.449352
+      },
+      {
+        "V_cap": 65535,
+        "V_actual": 47885,
+        "active_mb": 20.49110221862793,
+        "comp_ratio": 4.307927804640667,
+        "train_ms": 2130.341318,
+        "renum_ms": 21.476844,
+        "enc16t_ms": 477.237259,
+        "range_16t_ms": 2.330163,
+        "sort_16t_ms": 42.220956
+      }
+    ],
+    "tau_sweep_8cols": {
+      "tau_1.25": {
+        "tau": 1.25,
+        "correct_cols": 5,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 42.288126,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 43.506403,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 40.451322,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": false,
+            "sort16t_ms": 30.739534,
+            "mb": 4.946938514709473
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": false,
+            "sort16t_ms": 22.769474,
+            "mb": 5.723699569702148
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": false,
+            "sort16t_ms": 67.61617,
+            "mb": 30.53781509399414
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": false,
+            "sort16t_ms": 53.956626,
+            "mb": 10.218889236450195
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": false,
+            "sort16t_ms": 15.093552,
+            "mb": 2.6445541381835938
+          }
+        }
+      },
+      "tau_1.50": {
+        "tau": 1.5,
+        "correct_cols": 8,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 43.700154,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 45.0647,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 34.128103,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": true,
+            "sort16t_ms": 31.918174,
+            "mb": 7.1792802810668945
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": true,
+            "sort16t_ms": 27.253794,
+            "mb": 7.407697677612305
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": true,
+            "sort16t_ms": 25.598282,
+            "mb": 45.776371002197266
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": false,
+            "sort16t_ms": 40.054079,
+            "mb": 10.218889236450195
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": false,
+            "sort16t_ms": 19.434337,
+            "mb": 2.6445541381835938
+          }
+        }
+      },
+      "tau_1.75": {
+        "tau": 1.75,
+        "correct_cols": 8,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 52.295354,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 41.871386,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 34.025303,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": true,
+            "sort16t_ms": 29.095586,
+            "mb": 7.1792802810668945
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": true,
+            "sort16t_ms": 31.27607,
+            "mb": 7.407697677612305
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": true,
+            "sort16t_ms": 31.533614,
+            "mb": 45.776371002197266
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": false,
+            "sort16t_ms": 53.984845,
+            "mb": 10.218889236450195
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": false,
+            "sort16t_ms": 15.27887,
+            "mb": 2.6445541381835938
+          }
+        }
+      },
+      "tau_2.00": {
+        "tau": 2.0,
+        "correct_cols": 8,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 44.597355,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 42.250656,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 36.250032,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": true,
+            "sort16t_ms": 31.932838,
+            "mb": 7.1792802810668945
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": true,
+            "sort16t_ms": 32.052351,
+            "mb": 7.407697677612305
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": true,
+            "sort16t_ms": 32.089844,
+            "mb": 45.776371002197266
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": false,
+            "sort16t_ms": 46.427542,
+            "mb": 10.218889236450195
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": false,
+            "sort16t_ms": 15.209785,
+            "mb": 2.6445541381835938
+          }
+        }
+      },
+      "tau_2.50": {
+        "tau": 2.5,
+        "correct_cols": 8,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 41.688284,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 41.962956,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 37.531145,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": true,
+            "sort16t_ms": 29.746431,
+            "mb": 7.1792802810668945
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": true,
+            "sort16t_ms": 26.914557,
+            "mb": 7.407697677612305
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": true,
+            "sort16t_ms": 24.756011,
+            "mb": 45.776371002197266
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": false,
+            "sort16t_ms": 46.871395,
+            "mb": 10.218889236450195
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": false,
+            "sort16t_ms": 14.902895,
+            "mb": 2.6445541381835938
+          }
+        }
+      },
+      "tau_3.00": {
+        "tau": 3.0,
+        "correct_cols": 6,
+        "cols": {
+          "CB_URL_1M": {
+            "ratio": 4.307927804640667,
+            "bypassed": false,
+            "sort16t_ms": 42.406147,
+            "mb": 20.49110221862793
+          },
+          "CB_Referer_1M": {
+            "ratio": 3.6491136824152934,
+            "bypassed": false,
+            "sort16t_ms": 45.944536,
+            "mb": 21.844013214111328
+          },
+          "CB_Title_1M": {
+            "ratio": 6.055669252023425,
+            "bypassed": false,
+            "sort16t_ms": 33.772851,
+            "mb": 22.4273738861084
+          },
+          "CB_SearchPhrase_1M": {
+            "ratio": 1.451257229035628,
+            "bypassed": true,
+            "sort16t_ms": 31.432723,
+            "mb": 7.1792802810668945
+          },
+          "CB_UserAgentMinor_1M": {
+            "ratio": 1.2942149718731286,
+            "bypassed": true,
+            "sort16t_ms": 30.491803,
+            "mb": 7.407697677612305
+          },
+          "UUID_36B_1M": {
+            "ratio": 1.4990060965822039,
+            "bypassed": true,
+            "sort16t_ms": 26.689621,
+            "mb": 45.776371002197266
+          },
+          "TPCH_lcomment_1M": {
+            "ratio": 2.847437799583809,
+            "bypassed": true,
+            "sort16t_ms": 43.361265,
+            "mb": 29.097651481628418
+          },
+          "TPCH_pname_200K": {
+            "ratio": 2.6506248070692706,
+            "bypassed": true,
+            "sort16t_ms": 11.063087,
+            "mb": 7.009720802307129
+          }
+        }
+      }
+    }
+  }
+}

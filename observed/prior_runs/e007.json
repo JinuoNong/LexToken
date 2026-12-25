@@ -1,0 +1,170 @@
+{
+  "duckdb_version": "1.5.6",
+  "pyarrow_version": "25.0.1",
+  "cross_dict_5m": {
+    "storage": {
+      "LexToken_Independent_Dicts_MB": {
+        "URL_5M": 114.87426376342773,
+        "Referer_5M": 145.99566650390625,
+        "Fact_3M": 67.05925846099854,
+        "Dim": 23.94361400604248,
+        "total_fact_dim_ref_mb": 236.99853897094727
+      },
+      "PVLDB26_Frozen_Global_Dict_MB": {
+        "Fact_3M": 108.56866645812988,
+        "Dim": 36.549089431762695,
+        "Referer_5M": 252.2401638031006,
+        "total_fact_dim_ref_mb": 397.35791969299316
+      }
+    },
+    "threads": {
+      "1t": {
+        "DuckDB_1.5.6_Uncompressed": {
+          "CC1_CrossCol_Eq_ms": 382.9880729317665,
+          "CC2_CrossCol_Lt_ms": 366.4985978975892,
+          "AGG1_Range_CountDistinct_ms": 104.23042252659798,
+          "JOIN1_Selective_ms": 130.45688159763813,
+          "JOIN2_Full_ms": 651.1131823062897
+        },
+        "DuckDB_1.5.6_FSST": {
+          "CC1_CrossCol_Eq_ms": 1741.9118070974946,
+          "CC2_CrossCol_Lt_ms": 1761.6376774385571,
+          "AGG1_Range_CountDistinct_ms": 790.035666897893,
+          "JOIN1_Selective_ms": 659.8972044885159,
+          "JOIN2_Full_ms": 1190.1360927149653
+        },
+        "PyArrow_25.0_Cpp": {
+          "CC1_CrossCol_Eq_ms": 15.222189016640186,
+          "CC2_CrossCol_Lt_ms": 66.97459798306227,
+          "AGG1_Range_CountDistinct_ms": 138.77755403518677,
+          "JOIN1_Selective_ms": 334.450451657176,
+          "JOIN2_Full_ms": 858.1699831411242
+        },
+        "LexToken_CrossDict": {
+          "CC1_CrossCol_Eq_ms": 55.90368,
+          "CC1_bridge_ms": 7.006943,
+          "CC2_CrossCol_Lt_ms": 56.771017,
+          "CC2_bridge_ms": 6.768695,
+          "AGG1_Range_CountDistinct_ms": 30.853141,
+          "JOIN1_Selective_cold_ms": 178.627496,
+          "JOIN1_bridge_ms": 10.573602,
+          "JOIN1_sort_ms": 135.481806,
+          "JOIN1_presorted_merge_ms": 31.280671,
+          "JOIN2_Full_cold_ms": 1476.628874,
+          "JOIN2_bridge_ms": 7.674295,
+          "JOIN2_sort_ms": 1230.077415,
+          "JOIN2_presorted_merge_ms": 238.735122
+        }
+      },
+      "16t": {
+        "DuckDB_1.5.6_Uncompressed": {
+          "CC1_CrossCol_Eq_ms": 26.606732979416847,
+          "CC2_CrossCol_Lt_ms": 31.78450930863619,
+          "AGG1_Range_CountDistinct_ms": 15.448428690433502,
+          "JOIN1_Selective_ms": 37.81631123274565,
+          "JOIN2_Full_ms": 81.27399813383818
+        },
+        "DuckDB_1.5.6_FSST": {
+          "CC1_CrossCol_Eq_ms": 151.76323149353266,
+          "CC2_CrossCol_Lt_ms": 151.68388653546572,
+          "AGG1_Range_CountDistinct_ms": 75.20623411983252,
+          "JOIN1_Selective_ms": 111.9632264599204,
+          "JOIN2_Full_ms": 154.50960490852594
+        },
+        "PyArrow_25.0_Cpp": {
+          "CC1_CrossCol_Eq_ms": 11.835646815598011,
+          "CC2_CrossCol_Lt_ms": 61.57396174967289,
+          "AGG1_Range_CountDistinct_ms": 134.22175496816635,
+          "JOIN1_Selective_ms": null,
+          "JOIN2_Full_ms": null
+        },
+        "LexToken_CrossDict": {
+          "CC1_CrossCol_Eq_ms": 15.176164,
+          "CC1_bridge_ms": 8.114931,
+          "CC2_CrossCol_Lt_ms": 14.3761,
+          "CC2_bridge_ms": 7.292343,
+          "AGG1_Range_CountDistinct_ms": 7.780497,
+          "JOIN1_Selective_cold_ms": 88.672728,
+          "JOIN1_bridge_ms": 17.279549,
+          "JOIN1_sort_ms": 37.207484,
+          "JOIN1_presorted_merge_ms": 36.392372,
+          "JOIN2_Full_cold_ms": 232.496728,
+          "JOIN2_bridge_ms": 16.233707,
+          "JOIN2_sort_ms": 171.82052099999999,
+          "JOIN2_presorted_merge_ms": 47.90359
+        }
+      }
+    }
+  },
+  "het_fsst_tok_join": {
+    "fact_rows": 1000000,
+    "dim_rows": 421676,
+    "fsst_phys_mb": 58.516682624816895,
+    "fsst_vocab": 449,
+    "tok_dim_mb": 14.672499656677246,
+    "tok_vocab": 65535,
+    "expected_pairs": 186990,
+    "expected_id_sum": 175187193858,
+    "duckdb_fsst_1t_ms": 535.4704605415463,
+    "duckdb_fsst_16t_ms": 174.250858835876,
+    "threads": {
+      "1t": {
+        "cold_ms": 1570.923847,
+        "bridge_ms": 1.37505,
+        "sort_ms": 1337.8600999999999,
+        "merge_ms": 235.613475
+      },
+      "16t": {
+        "cold_ms": 260.563027,
+        "bridge_ms": 3.709506,
+        "sort_ms": 175.453755,
+        "merge_ms": 69.193033
+      }
+    }
+  },
+  "tpch_sf2_12m": {
+    "storage": {
+      "DuckDB_1.5.6_Uncompressed": {
+        "build_ms": 725.2412922680378,
+        "file_mb": null
+      },
+      "DuckDB_1.5.6_FSST": {
+        "build_ms": 5217.370251193643,
+        "file_mb": 121.26171875
+      },
+      "LexToken_e006": {
+        "raw_mb": 394.7340784072876,
+        "active_mb": 120.61274242401123,
+        "comp_ratio": 2.8932710180126016,
+        "V": 14426,
+        "train_ms": 228.555863,
+        "renum_ms": 5.054853,
+        "enc_ms": 716.965333
+      }
+    },
+    "threads_16t": {
+      "DuckDB_1.5.6_Uncompressed": {
+        "L_Range_ms": 11.134249158203602,
+        "L_Prefix_ms": 9.853326715528965,
+        "L_MinMax_ms": 11.29817683249712,
+        "L_TopK100_ms": 10.887104086577892,
+        "L_Sort12M_ms": 750.7901126518846
+      },
+      "DuckDB_1.5.6_FSST": {
+        "L_Range_ms": 44.779619202017784,
+        "L_Prefix_ms": 43.349454179406166,
+        "L_MinMax_ms": 44.83384173363447,
+        "L_TopK100_ms": 47.35471587628126,
+        "L_Sort12M_ms": 797.6488247513771
+      },
+      "LexToken_e006": {
+        "L_Range_ms": 2.859448,
+        "L_Prefix_ms": 3.287657,
+        "L_MinMax_ms": 4.285907,
+        "L_TopK100_ms": 8.469199,
+        "L_Sort12M_ms": 534.680339
+      }
+    },
+    "N": 11997996
+  }
+}

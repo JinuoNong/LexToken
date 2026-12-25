@@ -1,0 +1,214 @@
+{
+  "guardrail_32b_audit": {
+    "ClickBench_URL": {
+      "raw_mb": 92.0888900756836,
+      "comp_ratio": 4.307927804640667,
+      "active_mb": 20.49110221862793,
+      "bypassed": false,
+      "sort_1t_ms": 275.383073,
+      "sort_16t_ms": 45.849624
+    },
+    "ClickBench_Referer": {
+      "raw_mb": 83.52598857879639,
+      "comp_ratio": 3.6491136824152934,
+      "active_mb": 21.844013214111328,
+      "bypassed": false,
+      "sort_1t_ms": 262.709856,
+      "sort_16t_ms": 41.204123
+    },
+    "ClickBench_Title": {
+      "raw_mb": 139.627459526062,
+      "comp_ratio": 6.055669252023425,
+      "active_mb": 22.4273738861084,
+      "bypassed": false,
+      "sort_1t_ms": 224.092979,
+      "sort_16t_ms": 37.897598
+    },
+    "ClickBench_SearchPhrase": {
+      "raw_mb": 10.99398136138916,
+      "comp_ratio": 1.451257229035628,
+      "active_mb": 10.99398136138916,
+      "bypassed": true,
+      "sort_1t_ms": 127.580795,
+      "sort_16t_ms": 30.178705
+    },
+    "ClickBench_UserAgentMinor": {
+      "raw_mb": 11.22239875793457,
+      "comp_ratio": 1.2942149718731286,
+      "active_mb": 11.22239875793457,
+      "bypassed": true,
+      "sort_1t_ms": 125.331575,
+      "sort_16t_ms": 32.556764
+    },
+    "UUID_36B_1M_WithGuard": {
+      "raw_mb": 49.59107208251953,
+      "comp_ratio": 1.4990060965822039,
+      "active_mb": 49.59107208251953,
+      "bypassed": true,
+      "sort_1t_ms": 120.916652,
+      "sort_16t_ms": 24.318449
+    },
+    "UUID_36B_1M_NoGuard": {
+      "raw_mb": 49.59107208251953,
+      "comp_ratio": 1.4990060965822039,
+      "active_mb": 30.53781509399414,
+      "bypassed": false,
+      "sort_1t_ms": 466.90224,
+      "sort_16t_ms": 52.689731
+    },
+    "TPCH_part_pname_200k": {
+      "raw_mb": 7.7726640701293945,
+      "comp_ratio": 2.8521435822137233,
+      "active_mb": 2.45770263671875,
+      "bypassed": false,
+      "sort_1t_ms": 57.43099,
+      "sort_16t_ms": 13.18286
+    }
+  },
+  "tpch_sf1": {
+    "storage": {
+      "DuckDB_1.5.6_Uncompressed": {
+        "build_ms": 2239.077178761363,
+        "file_mb": null,
+        "codecs": {
+          "l_shipinstruct": {
+            "Uncompressed": 442
+          },
+          "l_comment": {
+            "Uncompressed": 783
+          },
+          "o_comment": {
+            "Uncompressed": 321
+          }
+        }
+      },
+      "DuckDB_1.5.6_FSST": {
+        "build_ms": 4624.3065893650055,
+        "file_mb": 97.76171875,
+        "codecs": {
+          "l_comment": {
+            "Constant": 49,
+            "FSST": 244
+          },
+          "l_shipinstruct": {
+            "FSST": 97,
+            "Constant": 49
+          },
+          "o_comment": {
+            "FSST": 98,
+            "Constant": 13
+          }
+        }
+      },
+      "LexToken_32b": {
+        "l_comment": {
+          "raw_mb": 197.41719913482666,
+          "active_mb": 60.42801856994629,
+          "comp_ratio": 2.888136678967675,
+          "bypassed": false,
+          "train_ms": 151.168496,
+          "renum_ms": 4.321492,
+          "enc16t_ms": 295.5278
+        },
+        "l_shipinstruct": {
+          "raw_mb": 114.45630741119385,
+          "active_mb": 34.34103298187256,
+          "comp_ratio": 2.6662996769462946,
+          "bypassed": false,
+          "train_ms": 41.781933,
+          "renum_ms": 0.089886,
+          "enc16t_ms": 89.311621
+        },
+        "o_comment": {
+          "raw_mb": 80.84375,
+          "active_mb": 20.218408584594727,
+          "comp_ratio": 3.7155100497921327,
+          "bypassed": false,
+          "train_ms": 506.234143,
+          "renum_ms": 8.226974,
+          "enc16t_ms": 222.699401
+        }
+      }
+    },
+    "threads": {
+      "1t": {
+        "DuckDB_1.5.6_Uncompressed": {
+          "L_Range_ms": 74.25969652831554,
+          "L_Prefix_ms": 62.92140670120716,
+          "L_MinMax_ms": 73.15669860690832,
+          "L_TopK100_ms": 61.417282558977604,
+          "L_LateMat100_ms": 148.8875849172473,
+          "L_Sort6M_ms": 3324.626018293202,
+          "O_Sort1500K_ms": 815.1889545843005
+        },
+        "DuckDB_1.5.6_FSST": {
+          "L_Range_ms": 324.7530236840248,
+          "L_Prefix_ms": 321.11513800919056,
+          "L_MinMax_ms": 282.5295915827155,
+          "L_TopK100_ms": 265.44435042887926,
+          "L_LateMat100_ms": 443.2026604190469,
+          "L_Sort6M_ms": 3558.6454775184393,
+          "O_Sort1500K_ms": 886.6413692012429
+        },
+        "PyArrow_25.0_Cpp": {
+          "L_Range_ms": 73.30412697046995,
+          "L_Prefix_ms": 59.23980753868818,
+          "L_MinMax_ms": 162.58306242525578,
+          "L_TopK100_ms": 143.57732143253088,
+          "L_LateMat100_ms": 67.91809108108282,
+          "L_Sort6M_ms": 3611.9871735572815,
+          "O_Sort1500K_ms": 760.4484902694821
+        },
+        "LexToken_32b": {
+          "L_Range_ms": 47.932763,
+          "L_Prefix_ms": 34.271104,
+          "L_MinMax_ms": 9.673475,
+          "L_TopK100_ms": 19.359235,
+          "L_LateMat100_ms": 53.795529,
+          "L_Sort6M_ms": 2263.291112,
+          "O_Sort1500K_ms": 484.691703
+        }
+      },
+      "16t": {
+        "DuckDB_1.5.6_Uncompressed": {
+          "L_Range_ms": 5.995839834213257,
+          "L_Prefix_ms": 4.970804788172245,
+          "L_MinMax_ms": 5.85856381803751,
+          "L_TopK100_ms": 5.980790592730045,
+          "L_LateMat100_ms": 11.82583998888731,
+          "L_Sort6M_ms": 389.43713810294867,
+          "O_Sort1500K_ms": 108.09610411524773
+        },
+        "DuckDB_1.5.6_FSST": {
+          "L_Range_ms": 25.65702237188816,
+          "L_Prefix_ms": 25.89134406298399,
+          "L_MinMax_ms": 29.554673470556736,
+          "L_TopK100_ms": 28.736346401274204,
+          "L_LateMat100_ms": 41.22524335980415,
+          "L_Sort6M_ms": 382.09569826722145,
+          "O_Sort1500K_ms": 106.56784754246473
+        },
+        "PyArrow_25.0_Cpp": {
+          "L_Range_ms": 60.39894185960293,
+          "L_Prefix_ms": 47.99511283636093,
+          "L_MinMax_ms": 129.82070446014404,
+          "L_TopK100_ms": 144.14940774440765,
+          "L_LateMat100_ms": 65.95679838210344,
+          "L_Sort6M_ms": 3607.6697800308466,
+          "O_Sort1500K_ms": 738.1490338593721
+        },
+        "LexToken_32b": {
+          "L_Range_ms": 10.326529,
+          "L_Prefix_ms": 7.381458,
+          "L_MinMax_ms": 2.375377,
+          "L_TopK100_ms": 5.195415,
+          "L_LateMat100_ms": 8.137631,
+          "L_Sort6M_ms": 231.666685,
+          "O_Sort1500K_ms": 63.985811
+        }
+      }
+    },
+    "NL": 6001215,
+    "NO": 1500000
+  }
+}

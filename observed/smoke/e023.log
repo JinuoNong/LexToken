@@ -1,0 +1,13 @@
+PASS self-test pairs=28731 corrupt_errors=9720 cache_bytes_checked=1
+PASS lag boundaries and negative control
+PASS self-test pairs=28731 corrupt_errors=9720 cache_bytes_checked=1
+PASS lag boundaries and negative control
+verified all lags trial -1 pairs=516095 ties=1004
+verified all lags trial 0 pairs=516095 ties=1004
+verified all lags trial 1 pairs=516095 ties=1004
+verified all lags trial 2 pairs=516095 ties=1004
+direct [0.162685, 0.298761, 0.431947, 0.558534, 0.683856, 0.80397, 0.922097, 1.03559, 1.14693, 1.25423, 1.36019, 1.46385, 1.58372, 1.6831, 1.78087, 1.876]
+head2 [0.520594, 0.683872, 0.831992, 0.973428, 1.11131, 1.24312, 1.37247, 1.50035, 1.6256, 1.74475, 1.86141, 1.97637, 2.08812, 2.19892, 2.3082, 2.41414]
+two [4.82002, 4.92184, 5.02169, 5.11795, 5.21226, 5.30399, 5.38935, 5.46783, 5.54497, 5.62033, 5.69481, 5.7678, 5.83985, 5.9107, 5.98065, 6.04902]
+head8 [1.09361, 1.20514, 1.3192, 1.43506, 1.54917, 1.65627, 1.76124, 1.86142, 1.9605, 2.05564, 2.14924, 2.24022, 2.32986, 2.41973, 2.50628, 2.59023]
+COMPLETED

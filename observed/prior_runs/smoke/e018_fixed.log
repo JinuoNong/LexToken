@@ -1,0 +1,12 @@
+[lex_token_e018] standalone --self-test PASS (abi=20270018)
+[e018] self_test OK, abi=20270018
+[e018] Running Unified D/N Sweep (N=40000, threads=4)...
+  D/N=  0.1% (D=     31, avg=85.9B): Raw=2.65MB | Dict=0.06MB (u32=0.12MB) | FC-BP=0.02MB (5b) | LexToken=0.26MB (V=2785)
+  D/N=  1.0% (D=    310, avg=94.9B): Raw=2.92MB | Dict=0.09MB (u32=0.15MB) | FC-BP=0.05MB (9b) | LexToken=0.50MB (V=15783)
+  D/N=  5.0% (D=   1548, avg=95.8B): Raw=2.95MB | Dict=0.21MB (u32=0.27MB) | FC-BP=0.12MB (11b) | LexToken=1.12MB (V=44322)
+  D/N= 10.0% (D=   3097, avg=95.4B): Raw=2.94MB | Dict=0.35MB (u32=0.41MB) | FC-BP=0.19MB (12b) | LexToken=1.61MB (V=65535)
+  D/N= 25.0% (D=   7742, avg=96.0B): Raw=2.95MB | Dict=0.79MB (u32=0.85MB) | FC-BP=0.38MB (13b) | LexToken=1.79MB (V=65535)
+  D/N= 50.0% (D=  15484, avg=95.4B): Raw=2.94MB | Dict=1.53MB (u32=1.59MB) | FC-BP=0.66MB (14b) | LexToken=1.68MB (V=55410)
+  D/N=100.0% (D=  30968, avg=95.4B): Raw=2.94MB | Dict=2.99MB (u32=3.05MB) | FC-BP=1.19MB (15b) | LexToken=1.45MB (V=42307)
+[e018] Saved smoke/e018_fixed.json
+COMPLETED
